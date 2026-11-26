@@ -39,15 +39,6 @@ function autopilot(world) {
   return { steer, pitch };
 }
 
-/** A hurried pilot: same autopilot, but it reacts late and over-corrects. */
-function sloppyPilot(world) {
-  const { steer, pitch } = autopilot(world);
-  // Only correct every other step and overshoot the ring line.
-  const step = Math.floor(world.state.elapsed / STEP);
-  if (step % 2 === 0) return { steer: 0, pitch: 0 };
-  return { steer: -steer, pitch };
-}
-
 export function stageShot(name, world) {
   world.reset();
   if (name !== 'play' && name !== 'ring' && name !== 'end') {

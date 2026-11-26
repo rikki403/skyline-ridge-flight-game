@@ -3,7 +3,7 @@
 // score, rings, lives and distance. step() advances one fixed step and returns
 // what happened as bit flags, so the caller can react without the world knowing
 // about screens or sound. Nothing here allocates after createWorld returns.
-import { ALT, CORRIDOR, PLANE, RING_GAP, RING_POINTS, RING_RADIUS, RUNWAY, SEGMENT, SPEED } from './config.js';
+import { ALT, CORRIDOR, PLANE, RING_GAP, RING_POINTS, RING_RADIUS, RUNWAY, SPEED } from './config.js';
 
 export const EVENT_RING = 1;
 export const EVENT_HIT = 2;

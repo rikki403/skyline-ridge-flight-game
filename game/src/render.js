@@ -3,7 +3,7 @@
 // with the backdrop colour. A pseudo-3D chase view: the camera sits just behind
 // and above the plane and looks down the course, so the ridge, the runway and
 // the rings ahead are projected with perspective, near over far.
-import { ALT, CORRIDOR, DRAW_DISTANCE, FIELD, FONT, LIVES, PALETTE, RING_RADIUS, RUNWAY, SEGMENT, SPEED } from './config.js';
+import { DRAW_DISTANCE, FIELD, FONT, LIVES, PALETTE, RING_RADIUS, RUNWAY, SEGMENT } from './config.js';
 
 export const SCREEN_TITLE = 'title';
 export const SCREEN_PLAY = 'play';
