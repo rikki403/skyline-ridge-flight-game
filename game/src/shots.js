@@ -48,7 +48,7 @@ export function stageShot(name, world) {
     return { screen: SCREEN_TITLE, best: 0 };
   }
   const seconds = name === 'ring' ? RING_SECONDS : name === 'end' ? END_LIMIT_SECONDS : PLAY_SECONDS;
-  const pilot = name === 'end' ? sloppyPilot : autopilot;
+  const pilot = autopilot;
   if (name === 'end') {
     // Fly well first (collect a few rings), then dive into the ridge: a real
     // crash ends the flight, not a paper one.
